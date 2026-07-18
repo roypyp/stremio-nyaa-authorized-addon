@@ -1,0 +1,20 @@
+{
+  "name": "stremio-nyaa-authorized-addon",
+  "version": "1.1.0",
+  "private": true,
+  "description": "A safety-first Stremio anime stream add-on that searches authorized Nyaa uploaders using English, romaji, and Japanese titles and ranks English-subtitled releases.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/metadata.js && node --check src/nyaa.js && node --check src/utils.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "fast-xml-parser": "^5.10.1"
+  }
+}
